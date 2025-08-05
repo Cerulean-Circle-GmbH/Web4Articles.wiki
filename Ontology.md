@@ -31,3 +31,15 @@ A collaborative documentation space, here implemented as a folder in the reposit
 ---
 
 Add new terms as they are introduced in the project. Each definition should be clear, concise, and agreed upon by the team.
+
+### Logger
+An environment-aware logging utility used throughout the project. The Logger supports log levels (debug, info, warn, error) and is designed to be non-intrusive in production, only emitting output when explicitly enabled. See `Logger.ts` for implementation and usage.
+
+### CMMI (Capability Maturity Model Integration)
+A process and behavioral model for process improvement and organizational maturity. See [CMMI.md](./CMMI.md) for the five levels and detailed definitions.
+
+### DRY Principle (Don't Repeat Yourself)
+A software engineering principle that states every piece of knowledge must have a single, unambiguous, authoritative representation within a system. In this project, DRY applies to code, documentation, and process.
+
+### Verification Principle
+After any automated or scripted action, always verify the intended effect (e.g., file creation, output, or state change) and document any discrepancies for process improvement. This supports traceability and CMMI Level 4 maturity.
